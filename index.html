@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reminder App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+  <h1>Reminder App</h1>
+
+  <div class="input-box">
+    <input type="text" id="text" placeholder="Enter reminder">
+    <input type="datetime-local" id="time">
+    <button onclick="addReminder()">Add</button>
+  </div>
+
+  <div class="actions">
+    <button id="historyBtn" onclick="toggleHistory()">
+      Show Previous Reminders
+    </button>
+  </div>
+
+  <ul id="list"></ul>
+</div>
+
+<audio id="alarmSound" src="alarm.mp3" preload="auto"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

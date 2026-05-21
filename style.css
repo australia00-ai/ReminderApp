@@ -1,0 +1,183 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0b0d12;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  color: #e6e6e6;
+}
+
+/* APP CONTAINER */
+.app {
+  width: 460px;
+  background: #151922;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* INPUTS */
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 12px;
+  background: #1f2430;
+  border: 1px solid #2d3445;
+  color: white;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 5px #3b82f6;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* LIST */
+ul {
+  margin-top: 20px;
+  padding: 0;
+}
+
+/* CARD */
+li {
+  list-style: none;
+  background: #1c2230;
+  margin-bottom: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #2a3142;
+  transition: 0.2s;
+}
+
+/* HOVER EFFECT */
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* TEXT */
+small {
+  display: block;
+  color: #9aa3b2;
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+/* PROGRESS BAR */
+.progress {
+  width: 100%;
+  height: 8px;
+  background: #2a3142;
+  border-radius: 6px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  transition: width 0.5s ease;
+}
+
+/* STATE STYLES */
+
+/* Next reminder */
+.next {
+  border-left: 4px solid #22c55e;
+}
+
+/* Overdue */
+.overdue {
+  border: 2px solid #ef4444;
+  opacity: 0.85;
+}
+
+/* Urgent (under 5 mins) */
+.urgent {
+  border: 2px solid red;
+  animation: flash 1s infinite;
+}
+
+/* ACTION BUTTONS INSIDE CARD */
+li .actions {
+  margin-top: 10px;
+}
+
+/* BUTTON COLORS */
+li button {
+  font-size: 12px;
+  padding: 6px 10px;
+}
+
+/* DELETE */
+li button:nth-child(1) {
+  background: #ef4444;
+}
+
+li button:nth-child(1):hover {
+  background: #dc2626;
+}
+
+/* REUSE */
+li button:nth-child(2) {
+  background: #22c55e;
+}
+
+li button:nth-child(2):hover {
+  background: #16a34a;
+}
+
+/* SNOOZE BUTTONS */
+li button:nth-child(3),
+li button:nth-child(4),
+li button:nth-child(5) {
+  background: #6366f1;
+}
+
+li button:nth-child(3):hover,
+li button:nth-child(4):hover,
+li button:nth-child(5):hover {
+  background: #4f46e5;
+}
+
+/* FLASH ANIMATION */
+@keyframes flash {
+  0% { box-shadow: 0 0 5px red; }
+  50% { box-shadow: 0 0 20px red; }
+  100% { box-shadow: 0 0 5px red; }
+}
